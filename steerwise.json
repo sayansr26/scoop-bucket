@@ -1,0 +1,21 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/sayansr26/steerwise-cli/releases/download/v0.1.0/steerwise_0.1.0_windows_amd64.zip",
+            "bin": [
+                "steerwise.exe"
+            ],
+            "hash": "58cf47f50a002d1b174448c08fe052e0b3ec4757bb251927beed84d86115468c"
+        },
+        "arm64": {
+            "url": "https://github.com/sayansr26/steerwise-cli/releases/download/v0.1.0/steerwise_0.1.0_windows_arm64.zip",
+            "bin": [
+                "steerwise.exe"
+            ],
+            "hash": "3b988d757cff5e3c0c330afdd5139197962236fe079590d1887b69d219199397"
+        }
+    },
+    "homepage": "https://steerwise.s3techpulse.com",
+    "description": "Steerwise CLI, a terminal coding agent"
+}
