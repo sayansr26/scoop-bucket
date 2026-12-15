@@ -1,19 +1,19 @@
 {
-    "version": "0.1.5",
+    "version": "0.1.6",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sayansr26/steerwise-cli/releases/download/v0.1.5/steerwise_0.1.5_windows_amd64.zip",
+            "url": "https://github.com/sayansr26/steerwise-cli/releases/download/v0.1.6/steerwise_0.1.6_windows_amd64.zip",
             "bin": [
                 "steerwise.exe"
             ],
-            "hash": "96b60f314b85acb3584f1180847955b5b66dd8866fc90cc5c3d65137d5ed4091"
+            "hash": "be3fed3395df7b847fcf5185fc68c4b6c70c468f0b90d65be39ca041b1af31ce"
         },
         "arm64": {
-            "url": "https://github.com/sayansr26/steerwise-cli/releases/download/v0.1.5/steerwise_0.1.5_windows_arm64.zip",
+            "url": "https://github.com/sayansr26/steerwise-cli/releases/download/v0.1.6/steerwise_0.1.6_windows_arm64.zip",
             "bin": [
                 "steerwise.exe"
             ],
-            "hash": "511eed0d53056d3c73adbf66304930678e77aa3516ce074170c02ac0f00728f0"
+            "hash": "1773a620a2747050f621d5a058b715d39a147e1f4de0ecac5909fa9c893ebafa"
         }
     },
     "homepage": "https://steerwise.s3techpulse.com",
